@@ -1,0 +1,286 @@
+   @font-face {
+    font-family: "Rubik";
+    src: url("../font/Rubik-LightItalic.ttf");
+    font-weight: 50;
+    font-style: normal;
+   }
+   html {
+  scroll-behavior: smooth;
+   }
+   body {
+    font-family: "Rubik", sans-serif;
+    }
+    
+    p {
+      font-style: italic;
+    }
+    section {
+      padding: 50px 10%;
+    }
+
+    h1{
+      color: #ffd700;
+      font-weight: 900;
+    } 
+    h2 {
+      color: #0d2bc3;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h4{
+      color: #ffd700;
+        font-family: "Poppins", sans-serif;
+    }
+    /* HERO SECTION */
+   .hero {
+     min-height: 100vh;
+     background: linear-gradient(to right, #0d2bc3);
+     color: #fff;
+     display: grid;
+     place-items: center;
+     padding: 60px 10%;
+    }
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center; 
+      gap: 10px;
+      width: 100%;
+    }
+
+
+    .hero-text h4 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    /* Typing animation */
+    .typing {
+      color: #ffd700;
+      border-right: 3px solid #ffd700;
+    }
+
+    .hero-buttons a {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-right: 15px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .btn-primary {
+      background: #fff;
+      color: #0d2bc3;
+    }
+
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .hero-image {
+      display: grid;
+      place-items: center;
+      border-radius: 50px;
+    }
+    /*navigation*/
+    nav{
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #0d2bc3;
+      padding: 15px;
+    }
+
+    nav ul {
+     list-style: none;
+     display: grid;
+     grid-auto-flow: column;
+     justify-content: center;
+     gap: 30px;
+    }
+
+    nav ul li a{
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .about-image img {
+      width: 350px;
+      border-radius: 10px;
+    }
+    .about-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 05px;
+      align-items: center;
+    }
+    .about-content h2 {
+      color: #222;
+      margin-bottom: 15px;
+    }
+    .about-content p {
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    /* INFO*/
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px 30px;
+      margin-bottom: 30px;
+    }
+
+    .info-grid div {
+      font-size: 15px;
+    }
+
+    .info-grid span {
+      font-weight: bold;
+      color: #222;
+    }
+
+    /* BUTTONS */
+    .about-buttons a {
+      display: inline-block;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-right: 15px;
+      font-size: 14px;
+      border: 2px solid #0d2bc3;
+      color: #0d2bc3;
+    }
+
+    .about-buttons a:hover {
+      background: #0d2bc3;
+      color: white;
+    }
+
+    /*EDUCATION & EXPERIENCE */
+    .edu-exp-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+      gap:50px;
+    }
+
+    .timeline{
+      border-left:2px solid #0d2bc3;
+      padding-left:25px;
+    }
+
+    .timeline h3{
+      color:#222;
+      margin-bottom:5px;
+    }
+
+    .timeline span{
+      font-size:14px;
+      color:#888;
+    }
+    /*SERVICES*/
+    
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+    }
+
+    .services-container {
+      display: grid;
+      grid-template-columns: repeat(repeat(3, 1fr));
+      gap: 25px;
+    }
+
+    .service-box {
+      background: #ffffff;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+    }
+    .icon {
+      width: 70px;
+      height: 70px;
+      background: #0d2bc3;
+      color: #fff;
+      font-size: 30px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center; 
+      margin: 0 auto 20px;
+    }
+
+
+    .service-box h3 {
+      margin-bottom: 15px;
+      font-size: 20px;
+    }
+
+    .service-box a {
+      text-decoration: none;
+      color: #0d2bc3;
+      font-weight: bold;
+    }
+
+    /* SKILLS */
+   .skill-label {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .skill-bar-fill {
+      height: 16px;
+      background: #0d2bc3;
+      border-radius: 20px;
+    }
+
+    /* REVIEWS */
+    .review-box {
+      text-align: center;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+/*contct*/
+    .contact-form {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact-form label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+    }
+
+    .contact-form button {
+      padding: 12px 20px;
+      background: #0d2bc3;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      width: 100%;
+    }
+  
